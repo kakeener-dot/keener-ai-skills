@@ -6,7 +6,7 @@ Two Claude skills that ask a person what they want to keep human *before* they
 start prompting. Both are reflection and planning tools rather than production
 tools: neither writes the user's finished work, and both are built so that the
 more relational the writing is, the less the model contributes. I built them in
-[month–month] 2026 and revised them based on watching students, educators, and
+May-June 2026 and revised them based on watching students, educators, and
 friends use them.
 
 These have been tested informally, not studied. I designed the skills, ran the
